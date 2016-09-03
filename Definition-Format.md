@@ -1,4 +1,4 @@
-The definition supports a fair number of different element types, detailed below. The available types and their parameters are listed in the core.xmldef file.
+The definition supports a fair number of different element types, detailed below. The available types and their parameters are listed in the [core.xmldef](https://github.com/infinity8/StructuredXmlEditor/blob/master/StructuredXmlEditor/Core.xmldef) file.
 
 ---
 
