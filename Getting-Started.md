@@ -5,7 +5,7 @@ First download the latest public release [here](https://github.com/infinity8/Str
 ### Creating a project
 
 The application works on the concept of a 'project' which is essentially a root folder and a definition folder. As you have not yet run the tool you will be greeted with this dialog:
-[[NewProjectDialog]]
+![NewProjectDialog](images/NewProject.jpg)
 
 Click 'create new' to be lead through the process of creating the project file. It will prompt you to select the assets root folder, then a folder to store definitions in. You can also select a premade ProjectRoot.xml file to use that instead.
 
