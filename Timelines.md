@@ -1,4 +1,5 @@
-The timeline control (added in release v0.2) allows for editing keyframes.
+The timeline control (added in release v0.2) allows for editing keyframes in a more visual manner.
+
 ![Timeline](images/timeline.jpg)
 
 * [Example usage](images/Timelines.jpg)
