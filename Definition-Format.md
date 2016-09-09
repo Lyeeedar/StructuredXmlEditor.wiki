@@ -67,5 +67,9 @@ This represents a struct or collection imported from somewhere else. The allowed
 ### Struct
 This is the main structure defining element type. This contains a set of other elements. Can be set to collapse if all the children are primitives. Additionally a 'ChildAsName' can be set to use one of the children as the element name when written out.
 
+### Timeline
+This represents a timeline of keyframes that can also contain values. The other values can have an interpolated preview shown in the ui.
+This is identical (data side) to a collection containing a struct.
+
 ### Tree
 This represents a tree of strings.
