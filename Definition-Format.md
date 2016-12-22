@@ -12,7 +12,7 @@ This specifies the name that this element will be written out with.
 When set to true this will skip writing this element if it is at its default value.
 
 ##### VisibleIf
-This allows for specifying a simple expression to conditionally hide/show an element. Consists of a series of boolean expressions seperated by && (or is not supported).
+This allows for specifying a simple expression to conditionally hide/show an element. Consists of a series of boolean expressions seperated by && or ||.
 
 ##### TextColour
 The colour of the name of this element in the ui.
