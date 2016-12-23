@@ -26,4 +26,4 @@ There are two available link types. Duplicate and Reference. When a node is link
 - Reference: This link type is coloured purple and when used the GUID of the node is saved, which must then be reconstructed by whatever loads the data (the GUID is stored as an attribute on the node). If all the links to a node are set to reference then the first one will be set to duplicate for the purposes of saving.
 You can change the link type by clicking the edit button on a link.
 
-![Link Type](images/GraphLinkType.jpg) ![Reference Link Type](images/GraphReference.jpg)
+![Link Type](images/GraphLinkType.jpg) ![Reference Link Type](images/GraphReferenceType.jpg)
