@@ -2,7 +2,7 @@ The definition supports a fair number of different element types, detailed below
 
 ---
 
-#General Parameters
+# General Parameters
 The following parameters are found on all types.
 
 ##### Name
@@ -19,8 +19,8 @@ The colour of the name of this element in the ui.
 
 ##### Tooltip
 An optional tooltip to show on mouseover for this element.
-          
----          
+
+---
 
 # Primitive
 Primitive types are the types that can be represented simply as a single string. This means they can be converted into comma seperated lists by structs / collections that are set to collapse.
@@ -45,7 +45,7 @@ This represents a number. It can either be a int or float, and you can also set 
 This is a string. Nothing fancy here.
 
 ### Vector
-This represents a mathematical vector (currently only with 2 parameters, x and y). These values will be joined by commas when written out in the format x,y.
+This represents a mathematical vector. These values will be joined by commas when written out. You can pick the number of components (2-4) and the names to give those components.
 
 ---
 
@@ -53,6 +53,12 @@ This represents a mathematical vector (currently only with 2 parameters, x and y
 
 ### Collection
 This represents a collection of the specified child element. Can set a min and max count, and can also be collapsed (converted into a seperated list) if the child is a primitive type.
+
+### GraphCollection
+This represents a collection that is present as its own node in the Graph view.
+
+### GraphStruct
+this represent a struct that is present as its own node in the Graph view.
 
 ### Multiline String
 This represents a string that spans multiple lines. It has the option of having each line written out as its own element, or for the lines to be in a single element but seperated by \n characters.
