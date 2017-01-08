@@ -16,6 +16,13 @@ This tool is the first point of entry for the tool, and provides much of the fun
 
 ---
 
+## ProjectView
+![ProjectView](images/ProjectView.jpg)
+
+This tool allows browsing the data files in the project. It only shows files that have the correct extension (or end in .xml or .json), so should only provide this that can be opened by this tool. The entries can be searched using the search box found at the top.
+
+---
+
 ## FocusTool
 ![FocusTool](images/FocusTool.jpg)
 
