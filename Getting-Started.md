@@ -14,7 +14,8 @@ Once that is complete the tool will launch:
 
 At this point it is very empty. At the top left is the file menu and the toolbar. Mouse over the buttons to see a tooltip of what they do.
 
-### Creating a definition
+
+### Creating a new definition
 
 Now that we have the tool running we will want to create our first definition file. Navigate to File -> New Definition.
 ![New Definition Menu](images/NewDef.jpg)
@@ -48,3 +49,20 @@ Choose the definition you created earlier, and give it a name.
 ![New item](images/NewDefNewItemData.jpg)
 
 You can now set the values of the elements with the relevant editors
+
+
+### Using existing data
+
+You can also create a definition from existing data. To do this go to File -> Create Definition From Data.
+
+[!DefFromData](images/DefFromDataMenu.png)
+
+This will open a file selection window. Pick any number of files of the data type you want to generate data for then click open. This will show you a message box with the path to the saved definition. Find it and open it.
+
+[!NewDef](images/DefFromDataGenerated.png)
+
+Now often this won't be perfect, so some tweaking will be needed. For example in the document above I want to change the enums to files instead. To do this right click on the element, then go to Swap, then pick the new element you want it to be.
+
+[!Swap](images/DefFromDataSwap.png)
+
+This will attempt to keep your existing data as it switches, meaning you can easily swap between similar element types.
