@@ -1,3 +1,4 @@
+1.4.0 (https://github.com/infinity8/StructuredXmlEditor/releases/download/v1.4.0/StructuredXmlEditor.exe)
 1.3.2 (https://github.com/infinity8/StructuredXmlEditor/releases/download/v1.3.2/StructuredXmlEditor.exe)
 1.3.1 (https://github.com/infinity8/StructuredXmlEditor/releases/download/v1.3.1/StructuredXmlEditor.exe)
 1.3.0 (https://github.com/infinity8/StructuredXmlEditor/releases/download/v1.3.0/StructuredXmlEditor.exe)
