@@ -25,5 +25,6 @@ This tool allows browsing the data files in the project. It only shows files tha
 
 ## FocusTool
 ![FocusTool](images/FocusTool.jpg)
+![FocusTool](images/AsciiGridSelect.png)
 
-This tool is for use with the graph mode view. It displays the editors for the currently selected node in the graph.
+This tool is for viewing special editors for various elements. In the graph view and timeline it is used to view the contents of the selected element. For multiline strings it allows editing it as a asciigrid. More specialised editors are likely to be added to this in the future.
