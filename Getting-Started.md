@@ -55,14 +55,14 @@ You can now set the values of the elements with the relevant editors
 
 You can also create a definition from existing data. To do this go to File -> Create Definition From Data.
 
-[!DefFromData](images/DefFromDataMenu.png)
+![DefFromData](images/DefFromDataMenu.png)
 
 This will open a file selection window. Pick any number of files of the data type you want to generate data for then click open. This will show you a message box with the path to the saved definition. Find it and open it.
 
-[!NewDef](images/DefFromDataGenerated.png)
+![NewDef](images/DefFromDataGenerated.png)
 
 Now often this won't be perfect, so some tweaking will be needed. For example in the document above I want to change the enums to files instead. To do this right click on the element, then go to Swap, then pick the new element you want it to be.
 
-[!Swap](images/DefFromDataSwap.png)
+![Swap](images/DefFromDataSwap.png)
 
 This will attempt to keep your existing data as it switches, meaning you can easily swap between similar element types.
