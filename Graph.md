@@ -1,6 +1,6 @@
 Added in 1.0.0 is the 'GraphMode' for editing documents.
 
-![Graph](images/Graph.jpg)
+![Graph](images/GraphComplex.png)
 
 ---
 ## Creating
