@@ -1,6 +1,6 @@
 The timeline control (added in release v0.2) allows for editing keyframes in a more visual manner.
 
-![Timeline](images/timelines.jpg)
+![Timeline](images/Timelines.jpg)
 
 ### Navigation
 * You can use the mouse wheel to scroll in an out. The scrolling happens at the cursor position to help with maintaining your position.
