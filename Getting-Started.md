@@ -26,7 +26,7 @@ You will be prompted to choose a name, then the definition will open. A new docu
 Click the new item button to add a new item to the definition. This allows for selecting one of a number of different types. At the moment we only care about making a struct. So click that.
 ![New Struct](images/NewDefItemDropDown.jpg)
 
-You now have a single struct in your definition. Nest to the struct name you should see two icons. One is the add icon you should be familiar with, the other is the attributes icon. Click this.
+You now have a single struct in your definition. Next to the struct name you should see two icons. One is the add icon you should be familiar with, the other is the attributes icon. Click this.
 ![Struct Attributes](images/NewDefItemAttributes.jpg)
 
 This allows you to modify all the various pieces of data supported by this type. In our case set the name to 'MyData'.
