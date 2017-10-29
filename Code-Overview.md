@@ -13,4 +13,4 @@ Every action that sets a value on the data is wrapped by the [undo system](https
 Every 5 seconds when a document is not saved a backup of the document is written to the backups folder. If the tool crashes for any reason, then when it relaunches it can reopen the backups.
 
 # Editors
-The editors for each data type are stored in the [DataGridTemplates](https://github.com/infinity8/StructuredXmlEditor/blob/master/StructuredXmlEditor/View/Styles/DataGridTemplates.xaml) file. This is a collection of data templates for each type.
+The editors for each data type are stored in the [XmlDataViewTemplates](https://github.com/infinity8/StructuredXmlEditor/blob/master/StructuredXmlEditor/View/Styles/XmlDataViewTemplates.xaml) file. This is a collection of data templates for each type.
