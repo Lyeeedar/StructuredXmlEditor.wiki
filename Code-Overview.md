@@ -1,7 +1,7 @@
 This page will give a quick overview of the parts of the code if you decide to dig into it yourself.
 
 # Data and Definition
-Each data type in the tool exists in two parts. The [definition](https://github.com/infinity8/StructuredXmlEditor/blob/master/StructuredXmlEditor/View/Styles/DataGridTemplates.xaml) and the [item](https://github.com/infinity8/StructuredXmlEditor/tree/master/StructuredXmlEditor/Data). The definition describes the general parameters of the type (e.g. name, default value, min, max, etc). The item is a single instantiation of that definition. The item contains the current editted values, children and various changeable parameters.
+Each data type in the tool exists in two parts. The [definition](https://github.com/infinity8/StructuredXmlEditor/tree/master/StructuredXmlEditor/Definition) and the [item](https://github.com/infinity8/StructuredXmlEditor/tree/master/StructuredXmlEditor/Data). The definition describes the general parameters of the type (e.g. name, default value, min, max, etc). The item is a single instantiation of that definition. The item contains the current editted values, children and various changeable parameters.
 
 # Undo and Backups
 There are two systems for ensuring you do not lose any work. The undo system and the backup system.
