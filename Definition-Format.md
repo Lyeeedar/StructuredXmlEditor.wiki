@@ -63,10 +63,6 @@ this represent a struct that is present as its own node in the Graph view.
 ### Multiline String
 This represents a string that spans multiple lines. It has the option of having each line written out as its own element, or for the lines to be in a single element but seperated by \n characters.
 
-### Pair
-This represents a pair of values. A key which is used as the element name, and a value which is used as the element contents. Can only contain primitive values.
-This is identical to a struct with two children, one of which is set to be the ChildAsName.
-
 ### Reference
 This represents a struct or collection imported from somewhere else. The allowed names are listed in the Keys field.
 
