@@ -1,3 +1,4 @@
+1.9.0 (https://github.com/Lyeeedar/StructuredXmlEditor/releases/download/v1.9.0/StructuredXmlEditor.exe)
 1.8.0 (https://github.com/infinity8/StructuredXmlEditor/releases/download/v1.8.0/StructuredXmlEditor.exe)
 1.7.1 (https://github.com/infinity8/StructuredXmlEditor/releases/download/v1.7.1/StructuredXmlEditor.exe)
 1.7.0 (https://github.com/infinity8/StructuredXmlEditor/releases/download/v1.7.0/StructuredXmlEditor.exe)
